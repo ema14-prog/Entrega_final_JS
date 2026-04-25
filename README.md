@@ -16,8 +16,6 @@ ProyectoFinal-Rinaldi/
 │   └── main.js
 ├── data/
 │   └── preguntas.json
-├── img/
-│   └── favicon.ico
 └── README.md
 
 ## 🚀 Funcionalidades
@@ -64,13 +62,6 @@ ProyectoFinal-Rinaldi/
 - **JSON** para simular datos remotos.
 
 ---
-
-## 📸 Capturas (opcional)
-
-Podés agregar imágenes del proyecto en ejecución para mostrar cómo se ve la trivia:
-
-```markdown
-![Trivia Millonaria](./img/captura.png)
 
 📌 Autor
 Emanuel Rinaldi  
