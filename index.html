@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Proyecto Final Rinaldi Emanuel | Comisión 96015</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <h1><span>Trivia Millonaria - Proyecto Final - Rinaldi Emanuel</span></h1>
+      <hr />
+      <h2>
+        Este proyecto es una trivia interactiva hecha en JavaScript. Se integra
+        con HTML y CSS para que la interacción sea más visual y dinámica. El
+        jugador compite contra tres rivales ficticios. Cada respuesta correcta
+        suma 3 puntos y cada incorrecta resta 1. El menú permite jugar la trivia
+        completa, responder una pregunta al azar, ver el ranking de puntajes y
+        reiniciar la partida. Los puntajes se guardan en LocalStorage para
+        mantener la persistencia de datos. Las preguntas se cargan desde un
+        archivo JSON y los mensajes se muestran con SweetAlert2.
+      </h2>
+
+      
+      <div class="form-jugador">
+        <input
+          type="text"
+          id="nombreJugador"
+          placeholder="Tu nombre"
+          value="vos"
+        />
+        <button id="btnStart">Comenzar</button>
+      </div>
+
+     
+      <div class="menu">
+        <button id="btnJugar">Jugar trivia completa</button>
+        <button id="btnAzar">Pregunta al azar</button>
+        <button id="btnRanking">Ver ranking</button>
+        <button id="btnReset">Reiniciar puntaje</button>
+      </div>
+
+      
+      <div id="pregunta"></div>
+      <div id="opciones"></div>
+      <div id="resultado"></div>
+      <div id="ranking"></div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

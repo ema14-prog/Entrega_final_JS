@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p01",
+    "texto": "¿En qué año River ganó la Libertadores en Madrid?",
+    "opciones": ["2000", "2004", "2018", "2015"],
+    "correcta": "2018"
+  },
+  {
+    "id": "p02",
+    "texto": "¿En qué año se fundó River Plate?",
+    "opciones": ["1924", "1895", "1901", "1907"],
+    "correcta": "1901"
+  },
+  {
+    "id": "p03",
+    "texto": "¿En qué año ganó River su primera Copa Libertadores?",
+    "opciones": ["1960", "1975", "1996", "1986"],
+    "correcta": "1986"
+  },
+  {
+    "id": "p04",
+    "texto": "¿Qué equipo fue rival en la final de la Sudamericana 2014?",
+    "opciones": ["Atlético Nacional", "Santos", "Atlético Mineiro", "Peñarol"],
+    "correcta": "Atlético Nacional"
+  },
+  {
+    "id": "p05",
+    "texto": "¿Quién es el goleador histórico del club?",
+    "opciones": ["Gabriel Batistuta", "El Charro Moreno", "Ángel Labruna", "Rafael Santos Borré"],
+    "correcta": "Ángel Labruna"
+  }
+]
